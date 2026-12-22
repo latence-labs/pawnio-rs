@@ -11,6 +11,17 @@ Pure-Rust Windows `DeviceIoControl` bindings for the [PawnIO](https://pawnio.eu)
 - Serializable firmware backup, readback-verified hardware curves (SmartFan IV / SmartGuardian), and automatic restore on `Drop`.
 - Hardware-free unit testing via the `SuperIoBus` trait.
 
+## Installation
+
+This crate is not yet published on crates.io. Add it directly from Git:
+
+```toml
+[dependencies]
+pawnio-rs = { git = "https://github.com/latence-labs/pawnio-rs", tag = "v0.1.0" }
+```
+
+Because `[lib]` sets `name = "pawnio"`, import the crate as `use pawnio::...;`.
+
 ## Usage
 
 ```rust

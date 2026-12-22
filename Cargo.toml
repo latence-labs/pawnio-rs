@@ -1,0 +1,30 @@
+[package]
+name = "pawnio-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Pure-Rust Windows DeviceIoControl bindings for the PawnIO driver (CPU MSR/SMN telemetry and Super I/O fan control)"
+repository = "https://github.com/latence-labs/pawnio-rs"
+readme = "README.md"
+keywords = ["pawnio", "windows", "hardware", "msr", "superio"]
+categories = ["hardware-support", "os::windows-apis"]
+
+[lib]
+name = "pawnio"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+thiserror = "2"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_System_Threading",
+] }
+
+[dev-dependencies]
+serde_json = "1"

@@ -5,6 +5,7 @@ edition = "2021"
 license = "MIT OR Apache-2.0"
 description = "Pure-Rust Windows DeviceIoControl bindings for the PawnIO driver (CPU MSR/SMN telemetry and Super I/O fan control)"
 repository = "https://github.com/latence-labs/pawnio-rs"
+homepage = "https://latence.app"
 readme = "README.md"
 keywords = ["pawnio", "windows", "hardware", "msr", "superio"]
 categories = ["hardware-support", "os::windows-apis"]
